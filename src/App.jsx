@@ -4,7 +4,6 @@ export const practicecontext = createContext();
 console.log(practicecontext);
 const App = () => {
   const { count } = useContext(practicecontext);
-  console.log(count);
   return <div>mohan_reddy</div>;
 };
 
